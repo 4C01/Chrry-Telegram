@@ -1,0 +1,25 @@
+{
+  "name": "chrry-telegram-bot",
+  "version": "1.0.0",
+  "description": "A Telegram bot interface for the Chrry-Server API",
+  "main": "telegram_bot.js",
+  "scripts": {
+    "start": "node telegram_bot.js",
+    "dev": "nodemon telegram_bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "ai",
+    "chrry",
+    "api"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
